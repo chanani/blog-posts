@@ -4,9 +4,7 @@ date: "2026-12-14"
 tags: [ "AWS", "SAA-C03", "자격증" ]
 description: "AWS Solutions Architect Associate(SAA-C03) 합격 후기"
 ---
-이번에 **AWS Certified Solutions Architect - Associate(SAA-C03)** 자격증을 취득했습니다 🎉
-
-
+이번에 **AWS Certified Solutions Architect - Associate(SAA-C03)** 자격증을 취득했습니다 🎉  
 어떤 계기로 공부를 시작했고, 어떤 방식으로 준비했는지 정리해보려고 합니다.
 
 ## 🙋🏻 공부를 시작하게 된 이유
@@ -27,6 +25,10 @@ SAA는 다양한 서비스를 폭넓게 다루면서도 "이 요구사항에는 
 ## 📚 공부 방법
 
 학습 기간은 한 달 정도 소요됐고, 다행히 한 번에 합격했습니다😊
+
+<div align="center">
+  <img src="../../../assets/images/dev/회고/saa/result.png" alt="SAA-C03 시험 결과" width="600">
+</div>
 
 ### 이론 학습 - 인프런 강의 + AI
 
